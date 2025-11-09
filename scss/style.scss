@@ -1,0 +1,91 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Roboto", sans-serif;
+}
+
+.wrapper {
+  background: #e0e0e0;
+  border: 1px solid #c2c2c2;
+}
+
+.one {
+  margin-top: 25px;
+  margin-bottom: 100px;
+}
+
+.two {
+  margin-bottom: 25px;
+}
+
+.container,
+.wrapper {
+  width: 1300px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3 {
+  text-align: center;
+}
+
+h1 {
+  font-weight: 900;
+}
+
+h2 {
+  font-weight: 800;
+}
+
+h3 {
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+}
+
+p {
+  line-height: 1.6;
+  margin: 10px;
+}
+
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+}
+
+.pre {
+  margin-top: 50px;
+  margin-bottom: 50px;
+  p {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+}
+
+.img-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+}
+
+ul li::marker{
+  content: " \002D";
+}
+.dialog{
+  padding: 10px;
+}
+.dialog-item{
+  margin: 10px;
+  padding: 5px;
+}
